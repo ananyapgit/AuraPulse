@@ -1,0 +1,20 @@
+[
+  {
+    "deal_id": "DEAL-001",
+    "production_primary_reason": "RISK_SCORE_LOW",
+    "shadow_primary_reason": "TODO",
+    "shadow_secondary_reasons": [],
+    "shadow_score": 0.0,
+    "timestamp": "2026-01-14T18:53:40.944062",
+    "notes": "Placeholder entry. Replace with shadow results."
+  },
+  {
+    "deal_id": "DEAL-002",
+    "production_primary_reason": "CREDIT_CHECK_FAILED",
+    "shadow_primary_reason": "TODO",
+    "shadow_secondary_reasons": [],
+    "shadow_score": 0.0,
+    "timestamp": "2026-01-14T18:53:40.944062",
+    "notes": "Placeholder entry. Replace with shadow results."
+  }
+]

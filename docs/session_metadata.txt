@@ -1,0 +1,12 @@
+session_id: 20260121_181703
+camera_fps_measured: 30.036787960519526
+resolution: 640x480
+roi_definition: forehead and cheeks
+algorithm: POS
+bandpass_range_hz: 0.7-4.0
+window_length_seconds: 20.0
+overlap_seconds: 0
+stabilization: rolling_median
+datetime: 2026-01-21T18:17:26.487295
+environment_os: Windows-11-10.0.26100-SP0
+python_version: 3.12.8

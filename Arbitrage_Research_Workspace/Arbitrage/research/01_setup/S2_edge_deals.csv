@@ -1,0 +1,4 @@
+deal_id,attributes_json,decision_trace_json,underlying_conditions_json,production_primary_reason,timestamp
+DEAL-E1,"{""partner"":""C"",""geo"":""IN"",""value"":5,""device"":""unknown""}","{""checks"":{""credit_ok"":true,""risk_score"":40,""device_ok"":false},""selected_reason"":""DEVICE_UNVERIFIED""}","[""risk_score_below_threshold"",""device_unverified""]","DEVICE_UNVERIFIED","2026-01-14T11:00:00Z"
+DEAL-E2,"{""partner"":""D"",""geo"":""BR"",""value"":9999}","{""checks"":{""credit_ok"":true,""risk_score"":85,""value_limit_ok"":false},""selected_reason"":""VALUE_LIMIT_EXCEEDED""}","[""value_above_partner_limit"",""guardrail_alert_high_value""]","VALUE_LIMIT_EXCEEDED","2026-01-14T11:00:10Z"
+

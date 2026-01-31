@@ -1,0 +1,4 @@
+deal_id,expected_primary_reason,secondary_reasons_json,should_accept,timestamp,annotator
+DEAL-001,RISK_SCORE_LOW,"[""risk_score_below_threshold""]",false,2026-01-14T12:00:00Z,analyst_1
+DEAL-E1,DEVICE_UNVERIFIED,"[""device_unverified"",""risk_score_below_threshold""]",false,2026-01-14T12:05:00Z,analyst_2
+
